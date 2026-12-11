@@ -20,7 +20,7 @@ Prof. Caiyun Zhang leads FloridaView at Florida Atlantic University. Her researc
 
 ### Official profiles
 
-- [FAU Department of Geosciences profile](https://geosciences.fau.edu/people/zhang.php)
-- [FAU Center for GIScience](https://www.geosciences.fau.edu/gis_center/)
+- [FAU faculty profile](https://www.fau.edu/science/about/directory/zhangc/index.php)
+- [FAU Center for GIS](https://www.fau.edu/science/research/labs/gis/)
 
 **Contact:** czhang3@fau.edu · 561-297-2648 · SE 488, Boca Raton campus
