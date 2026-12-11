@@ -19,6 +19,16 @@ FloridaView is a **gateway, not a duplicate archive**. Large datasets remain wit
 
 The LiDAR learning path is published now. The associated large teaching datasets will be cataloged here only after their source, rights, spatial reference, version, checksum, and durable download location are verified. Until then, the data packages remain **in preparation** rather than linking to uncertain copies.
 
+## Florida GIS data catalog
+
+### FL GIS Data
+
+[FL GIS Data](https://flgisdata.com/) provides a centralized catalog for discovering and downloading Florida geospatial datasets from multiple authoritative sources. The catalog includes statewide datasets spanning boundaries, hydrology, flood zones, wetlands, species, soils, infrastructure, elevation, coastal resources, and land cover.
+
+Datasets include documented source information and are checked against publishing agencies on a recurring basis. Statewide File Geodatabase downloads are available without an account, while free-account tools support clipping data to a project area and exporting selected layers for GIS workflows.
+
+[Explore FL GIS Data →](https://flgisdata.com/)
+
 ## Florida data portals
 
 ### Florida Geographic Data Library (FGDL)
@@ -57,4 +67,4 @@ Conservation, natural-community, Florida Forever, and other ecological GIS resou
 - [NOAA Digital Coast](https://coast.noaa.gov/digitalcoast/) — coastal elevation, imagery, land cover, and coastal decision-support resources.
 - [NASA Earthdata](https://www.earthdata.nasa.gov/) — NASA Earth observation datasets, services, and tools.
 
-_Last verified: 2026-10-07._
+_Last verified: 2026-12-09._
