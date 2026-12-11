@@ -15,7 +15,7 @@ Email: [czhang3@fau.edu](mailto:czhang3@fau.edu)
 Phone: 561-297-2648  
 Office: SE 488, Boca Raton campus
 
-[FAU faculty profile](https://geosciences.fau.edu/people/zhang.php)
+[FAU faculty profile](https://www.fau.edu/science/about/directory/zhangc/index.php)
 
 ## Website corrections
 
